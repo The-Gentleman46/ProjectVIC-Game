@@ -3,7 +3,12 @@ guid: a362f779ee256b54c806f7cb3b287f5d
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pavement
+    second: {fileID: 2100000, guid: 40c57680a7cd9fa4aac2c007ed7be7c4, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
