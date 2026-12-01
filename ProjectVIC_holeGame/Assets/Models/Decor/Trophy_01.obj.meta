@@ -3,7 +3,12 @@ guid: 09efeedd1b00e03429f41250f33d8c98
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Trophy_Cube.024Mat
+    second: {fileID: 2100000, guid: 6523a291e836f904f9673a94aee59e4c, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
